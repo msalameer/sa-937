@@ -1,0 +1,53 @@
+{
+  "project": {
+    "name": "sa-937",
+    "version": "1.0.0",
+    "author": "msalameer"
+  },
+  "paths": {
+    "input": "~/FCP_Workspace/footage",
+    "output": "~/FCP_Workspace/exports",
+    "projects": "~/FCP_Workspace/projects",
+    "temp": "~/FCP_Workspace/temp",
+    "logs": "./logs"
+  },
+  "fcp": {
+    "application": "Final Cut Pro",
+    "timeout": 300,
+    "enable_applescript": true
+  },
+  "youtube": {
+    "resolution": "1080p",
+    "frame_rate": 30,
+    "codec": "h264",
+    "bitrate": "8000k"
+  },
+  "instagram": {
+    "resolution": "1080x1080",
+    "frame_rate": 30,
+    "aspect_ratio": "1:1"
+  },
+  "ads": {
+    "30s": {
+      "duration": 30,
+      "resolution": "1920x1080",
+      "codec": "h264"
+    },
+    "60s": {
+      "duration": 60,
+      "resolution": "1920x1080",
+      "codec": "h264"
+    }
+  },
+  "processing": {
+    "threads": 4,
+    "batch_size": 10,
+    "timeout_per_file": 600
+  },
+  "subtitles": {
+    "language": "ar",
+    "font": "Arial",
+    "size": 24,
+    "position": "bottom"
+  }
+}

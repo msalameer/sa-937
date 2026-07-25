@@ -1,0 +1,33 @@
+Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# المجلدات الحساسة
+footage/
+exports/
+temp/
+logs/
+
+# ملفات النسخ الاحتياطية
+*.bak
+*.tmp
+
+# ملفات Final Cut Pro
+*.fcpxml
+*.fcpevent
+*.fcpevents
